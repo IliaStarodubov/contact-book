@@ -1,4 +1,9 @@
-import { Controller, type Control, type FieldErrors, type UseFormRegister } from "react-hook-form";
+import {
+    Controller,
+    type Control,
+    type FieldErrors,
+    type UseFormRegister,
+} from "react-hook-form";
 import Form from "react-bootstrap/Form";
 import { TypeSelect } from "@/components/atoms/TypeSelect";
 import type { ContactFormValues } from "@/components/molecules/contactForm.types";

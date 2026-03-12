@@ -10,18 +10,10 @@ import { contactFormSchema } from "@/components/molecules/contactForm.schema";
 import { useSuccessTimer } from "@/components/molecules/useSuccessTimer";
 import { addContact, updateContact } from "@/store/contactsSlice";
 import type { AppDispatch } from "@/store";
-import type { Contact, ContactType } from "@/types/contact";
-
-interface ContactFormProps {
-    initialValues?: Contact;
-    onSuccess: () => void;
-}
-
-interface ContactFormValues {
-    type: ContactType;
-    value: string;
-    description?: string;
-}
+import type {
+    ContactFormProps,
+    ContactFormValues,
+} from "@/components/molecules/contactForm.types";
 
 export const ContactForm = ({ initialValues, onSuccess }: ContactFormProps) => {
     const dispatch = useDispatch<AppDispatch>();
